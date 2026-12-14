@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Jacob Lavender | Combat & Systems Designer</title>
-<meta name="description" content="Jacob Lavender, Lead Combat & Systems Designer. Fortnite, Borderlands 3, Borderlands 2 VR, and Unreal Engine 5 projects. Reels and resume.">
+<meta name="description" content="Jacob Lavender, Lead Combat & Systems Designer. Dawnfire, Fortnite, Borderlands 3, and Borderlands 2 VR. Reels and resume.">
 <meta property="og:title" content="Jacob Lavender | Combat & Systems Designer">
 <meta property="og:description" content="Design reels, shipped games, and resume.">
 <meta property="og:image" content="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/397540/library_hero.jpg">
@@ -34,13 +34,11 @@
   .outline { color: transparent; -webkit-text-stroke: 2px var(--amber); }
   .ico { width: 18px; height: 18px; flex: none; }
 
-  /* Film grain over everything */
   body::after {
     content: ""; position: fixed; inset: 0; pointer-events: none; z-index: 50; opacity: .07;
     background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
   }
 
-  /* Nav */
   nav { position: fixed; top: 0; left: 0; right: 0; z-index: 40; display: flex; align-items: center; justify-content: space-between; padding: 12px 24px; background: linear-gradient(rgba(10,11,15,.92), rgba(10,11,15,0)); }
   .mono-mark { font: 24px var(--display); text-decoration: none; letter-spacing: .04em; }
   .mono-mark span { color: var(--amber); }
@@ -60,7 +58,6 @@
   .pill { display: inline-flex; align-items: center; gap: 8px; height: 40px; border: 2px solid var(--amber); color: var(--amber); padding: 0 16px; border-radius: 999px; font: 700 12px var(--mono); letter-spacing: .14em; text-transform: uppercase; text-decoration: none; }
   .pill:hover { background: var(--amber); color: var(--bg); }
 
-  /* Hero: drifting wall of game art behind giant type */
   .hero { position: relative; min-height: 78svh; display: flex; align-items: flex-end; overflow: hidden; padding: 120px 0 56px; }
   .mosaic { position: absolute; inset: -20% -10%; transform: rotate(-8deg); display: flex; flex-direction: column; gap: 14px; opacity: .85; }
   .row { display: flex; gap: 14px; width: max-content; animation: drift 90s linear infinite; }
@@ -76,7 +73,6 @@
   .tagline em { font-style: normal; color: var(--amber); }
   .intro { max-width: 580px; color: #cfcabf; margin: 0; }
 
-  /* Stats band */
   .stats { display: grid; grid-template-columns: repeat(4, 1fr); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
   .stat { padding: 30px 20px; border-right: 1px solid var(--line); }
   .stat:last-child { border-right: 0; }
@@ -88,7 +84,6 @@
   .section-head { margin-bottom: 32px; }
   .section-head h2 { font-size: clamp(48px, 8vw, 104px); }
 
-  /* Reels: the two videos side by side, above the Experience timeline */
   .reels { padding: 100px 0 0; scroll-margin-top: 40px; }
   .reel-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; }
   .reel { margin: 0; }
@@ -98,8 +93,6 @@
   .player iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
   .play { position: absolute; inset: 0; margin: auto; width: 84px; height: 84px; border-radius: 50%; background: var(--amber); display: grid; place-items: center; box-shadow: 0 0 0 12px rgba(255,180,58,.25); transition: transform .2s; }
   .player:hover .play { transform: scale(1.1); }
-  .player.soon { cursor: default; }
-  .player.soon::after { content: "Reel dropping soon"; position: absolute; inset: 0; display: grid; place-items: center; background: rgba(10,11,15,.6); font: 700 15px var(--mono); letter-spacing: .16em; text-transform: uppercase; color: var(--amber); }
   .reel-info h3 { font-size: clamp(32px, 3.4vw, 48px); margin: 6px 0 0; }
   .role { font-weight: 700; margin: 6px 0 2px; }
   .reel-info p, .card p { margin: 0; color: #cfcabf; font-size: 15px; max-width: 560px; }
@@ -113,12 +106,12 @@
   .card h3 { font-size: clamp(30px, 3.2vw, 46px); }
   .yr { position: absolute; top: 20px; right: 20px; font: 700 12px var(--mono); letter-spacing: .1em; background: rgba(10,11,15,.75); padding: 6px 10px; border: 1px solid var(--line); }
   .wide { grid-column: 1 / -1; }
-  /* Projects with no public art: hazard stripes, muted studio art */
   .dark { background: repeating-linear-gradient(-45deg, #15171e 0 22px, #1b1e27 22px 44px); }
   .dark img { filter: grayscale(1) brightness(.35) contrast(1.1); }
-  .stamp { position: absolute; top: 26px; left: 22px; font: 700 13px var(--mono); letter-spacing: .2em; color: var(--hot); border: 2px solid var(--hot); padding: 6px 10px; transform: rotate(-6deg); text-transform: uppercase; }
+  .feature { display: grid; grid-template-columns: 1.6fr 1fr; gap: 28px; align-items: end; }
+  .feature .play { margin: auto 20px 20px auto; width: 68px; height: 68px; } /* corner, so it doesn't cover the logo */
+  .feature .yr { position: static; display: inline-block; margin-bottom: 18px; }
 
-  /* Toolkit: compact chips, tap one for the story behind it */
   .skills { padding: 90px 0; background: var(--bg2); }
   .skill-cols { display: grid; grid-template-columns: repeat(3, 1fr); gap: 36px; }
   .chips { display: flex; flex-wrap: wrap; gap: 8px; margin: 14px 0 16px; }
@@ -127,7 +120,6 @@
   .chip[aria-pressed="true"] { background: var(--amber); border-color: var(--amber); color: var(--bg); }
   .note { min-height: 72px; margin: 0; padding: 14px 16px; border-left: 3px solid var(--amber); background: rgba(255,180,58,.06); color: #d9d4c9; font-size: 15px; }
 
-  /* Quotes */
   .quotes { padding: 110px 0; overflow: hidden; }
   .quotes .bgart { position: absolute; inset: 0; background: center / cover no-repeat; filter: brightness(.18) saturate(1.1); }
   .quotes .wrap { position: relative; }
@@ -136,8 +128,9 @@
   blockquote::before { content: "\201C"; display: block; font: 140px/.6 var(--display); color: var(--amber); height: 60px; }
   blockquote p { font: 500 clamp(22px, 2.3vw, 30px)/1.3 "Space Grotesk", sans-serif; margin: 0 0 16px; }
   cite { font: 700 12px var(--mono); letter-spacing: .14em; text-transform: uppercase; font-style: normal; color: var(--amber); }
+  cite a { text-decoration: none; }
+  cite a:hover { text-decoration: underline; }
 
-  /* Closing CTA */
   .cta { padding: 130px 0 60px; text-align: center; }
   .cta h2 { font-size: clamp(64px, 12vw, 180px); }
   .ctas { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; margin-top: 36px; }
@@ -148,7 +141,6 @@
   .cta .where { color: var(--muted); font: 500 13px var(--mono); letter-spacing: .1em; text-transform: uppercase; margin-top: 28px; }
   footer { border-top: 1px solid var(--line); padding: 24px 16px; text-align: center; color: var(--muted); font: 500 12px var(--mono); letter-spacing: .1em; }
 
-  /* Scroll reveal (only when JS runs) */
   .js .reveal { opacity: 0; transform: translateY(40px); transition: opacity .8s ease, transform .8s ease; }
   .js .reveal.in { opacity: 1; transform: none; }
 
@@ -162,6 +154,7 @@
     .skill-cols, .quote-grid, .bento, .reel-grid { grid-template-columns: 1fr; }
     .bento { gap: 14px; }
     .card { min-height: 320px; }
+    .feature { grid-template-columns: 1fr; gap: 20px; }
     .reels { padding-top: 70px; }
     .row img { width: 220px; }
   }
@@ -177,7 +170,6 @@
 </head>
 <body>
 
-<!-- Icon set: used with <svg class="ico"><use href="#i-..."/></svg> -->
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <symbol id="i-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></symbol>
   <symbol id="i-in" viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.05c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.78 2.65 4.78 6.1V21h-4v-5.6c0-1.34-.03-3.06-1.86-3.06-1.87 0-2.15 1.46-2.15 2.96V21H9z"/></symbol>
@@ -221,8 +213,7 @@
     <div class="section-head reveal"><h2 class="display">Reels</h2></div>
     <div class="reel-grid">
       <figure class="reel reveal">
-        <!-- Fortnite reel (2023 work): unlisted YouTube upload, ID after youtu.be/ -->
-        <button class="player" data-yt="T2DYPENrXbA" data-poster="img/fortnite.jpg" aria-label="Play the Fortnite design reel"></button>
+        <button class="player" data-yt="T2DYPENrXbA" aria-label="Play the Fortnite design reel"></button>
         <figcaption class="reel-info">
           <div class="label">Epic Games · 2020 – 2023</div>
           <h3 class="display">Fortnite</h3>
@@ -244,12 +235,15 @@
     <div class="section-head reveal"><h2 class="display">Experience</h2></div>
 
     <div class="bento">
-      <article class="card dark wide reveal">
-        <span class="stamp">Unannounced</span><span class="yr">2025 – NOW</span>
-        <div class="label">ProbablyMonsters · UE5</div>
-        <h3 class="display">Co-op action RPG</h3>
-        <div class="role">Lead &amp; Principal Combat Designer</div>
-        <p>Led the combat team and helped raise the external playtest score from 61 to 93. Built 32 player abilities and 20+ enemies.</p>
+      <article class="card dark wide feature reveal">
+        <button class="player" data-yt="AyXkIBqgcNc" aria-label="Play the Dawnfire announcement trailer"></button>
+        <div class="feature-info">
+          <span class="yr">2025 – NOW</span>
+          <div class="label">ProbablyMonsters · UE5</div>
+          <h3 class="display">Dawnfire</h3>
+          <div class="role">Lead &amp; Principal Combat Designer</div>
+          <p>Co-op action RPG, revealed at The Game Awards 2026 and coming in 2027. Led the combat team and helped raise the external playtest score from 61 to 93. Built 32 player abilities and 20+ enemies.</p>
+        </div>
       </article>
 
       <article class="card dark reveal">
@@ -284,32 +278,17 @@
         <span class="yr">2019 – 20</span>
         <div class="label">Gearbox Software · UE4</div>
         <h3 class="display">Borderlands 3</h3>
-        <div class="role">Systems Designer · Bounty of Blood DLC</div>
+        <div class="role">Systems Designer · Bounty of Blood DLC · Tiny Tina's Wonderlands</div>
         <p>Built shooting, projectile, and vehicle systems for multiplayer, plus chests, doors, pickups, and hazards; designed the Bounty of Blood encounters.</p>
-      </article>
-
-      <article class="card reveal">
-        <img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1286680/ss_e7499467fb6dbff279fdffd96ec380b157c5791a.1920x1080.jpg" alt="Tiny Tina's Wonderlands screenshot" loading="lazy">
-        <span class="yr">2020</span>
-        <div class="label">Gearbox Software · UE4</div>
-        <h3 class="display">Tiny Tina's Wonderlands</h3>
-        <div class="role">Systems Designer</div>
       </article>
 
       <article class="card reveal">
         <img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/991260/library_hero.jpg" alt="Borderlands 2 VR art" loading="lazy">
         <span class="yr">2017 – 19</span>
-        <div class="label">Gearbox Software · UE3</div>
+        <div class="label">Gearbox Software · UE3 / UE4</div>
         <h3 class="display">Borderlands 2 VR</h3>
-        <div class="role">Lead Designer</div>
+        <div class="role">Lead Designer · Penn &amp; Teller VR</div>
         <p>Led a 20-person team; personally pitched and secured PlayStation exclusivity with Sony.</p>
-      </article>
-
-      <article class="card reveal">
-        <img src="img/penn-teller-vr.jpg" alt="Penn & Teller VR art" loading="lazy">
-        <div class="label">Gearbox Software · UE4</div>
-        <h3 class="display">Penn &amp; Teller VR</h3>
-        <div class="role">Systems Designer</div>
       </article>
 
       <article class="card reveal">
@@ -317,7 +296,7 @@
         <span class="yr">2016</span>
         <div class="label">SMU Guildhall · UE4</div>
         <h3 class="display">Mouse Playhouse VR</h3>
-        <div class="role">Systems Designer. Where it started.</div>
+        <div class="role">Systems Designer · Shipped on Steam</div>
       </article>
     </div>
   </div>
@@ -332,7 +311,7 @@
         <div class="chips">
           <button class="chip" data-note="Owned the core combat loop, camera, controls, lock-on, and game feel at ProbablyMonsters, and the 3Cs at Jar of Sparks and People Can Fly.">Combat &amp; 3Cs</button>
           <button class="chip" data-note="Built 32 player abilities in GAS at ProbablyMonsters, and 20 abilities, 8 melee combos, and 3 ranged weapons at Jar of Sparks.">Abilities</button>
-          <button class="chip" data-note="Built 20+ enemies, from fodder to bosses, on modular State Trees at ProbablyMonsters, paced by an attack-token system that keeps telegraphs readable.">Enemy AI</button>
+          <button class="chip" data-note="Built 20+ enemies, from fodder to bosses, on State Trees at ProbablyMonsters, paced by an attack-token system that keeps telegraphs readable.">Enemy AI</button>
           <button class="chip" data-note="Designed encounters at ProbablyMonsters, Jar of Sparks, and People Can Fly, and for Borderlands 3's Bounty of Blood DLC.">Encounters</button>
           <button class="chip" data-note="Shipped 11 Fortnite weapons and items, including pistols, assault rifles, shotguns, rocket launchers, grenades, and jetpacks.">Weapons &amp; items</button>
           <button class="chip" data-note="Designed the economy, difficulty scaling, and meta progression at ProbablyMonsters, and live-service meta progression at Jar of Sparks.">Progression</button>
@@ -346,7 +325,7 @@
           <button class="chip" data-note="Hands-on in Unreal Engine 5 at ProbablyMonsters, Jar of Sparks, and People Can Fly; UE4 and UE3 at Gearbox.">Unreal 5</button>
           <button class="chip" data-note="Built systems hands-on in Blueprints and took them from prototype to game-ready with code, animation, VFX, and audio.">Blueprints</button>
           <button class="chip" data-note="Built abilities on the Gameplay Ability System at ProbablyMonsters, Jar of Sparks, and People Can Fly, and rebuilt Fortnite's melee system on it.">GAS</button>
-          <button class="chip" data-note="Built modular enemy AI on State Trees at ProbablyMonsters, and abilities and combos with them at Jar of Sparks.">State Trees</button>
+          <button class="chip" data-note="Built enemy AI on State Trees at ProbablyMonsters, and abilities and combos with them at Jar of Sparks.">State Trees</button>
           <button class="chip" data-note="Balanced combat, spells, and items with spreadsheet models, telemetry, and playtests at ProbablyMonsters, People Can Fly, and Epic.">Telemetry &amp; tuning</button>
           <button class="chip" data-note="Built designer tools and pipelines at every studio; several were folded into the studios' in-house toolsets.">Tools</button>
           <button class="chip" data-note="Also built in Unity with C#, scripted in Lua, and read and lightly coded C++.">Unity · Lua · C#</button>
@@ -357,7 +336,7 @@
         <div class="label">Lead</div>
         <div class="chips">
           <button class="chip" data-note="Mentored 15+ designers across five studios and promoted 5 direct reports.">Mentoring</button>
-          <button class="chip" data-note="Hired 10 people, including all 4 combat designers at ProbablyMonsters, and built People Can Fly's design interview process.">Hiring</button>
+          <button class="chip" data-note="Hired and mentored 4 designers at ProbablyMonsters, and built People Can Fly's design interview process.">Hiring</button>
           <button class="chip" data-note="Planned the combat team's milestones, sprints, roadmap, and scope, and ran combat design reviews at ProbablyMonsters.">Reviews &amp; roadmaps</button>
           <button class="chip" data-note="Personally pitched PlayStation exclusivity for Borderlands 2 VR to 2K and secured it with Sony, and managed 2K publisher and first-party relations.">Pitching</button>
           <button class="chip" data-note="Reduced Fortnite designer onboarding from 3 months to 3 weeks with the Gameplay team's docs, used by 100+ new hires.">Onboarding</button>
@@ -371,15 +350,15 @@
 <section class="quotes">
   <div class="bgart" style="background-image:url(https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1286680/library_hero.jpg)"></div>
   <div class="wrap">
-    <div class="section-head reveal"><h2 class="display">Word from the team</h2></div>
+    <div class="section-head reveal"><h2 class="display">Recommendations</h2></div>
     <div class="quote-grid">
       <blockquote class="reveal">
         <p>He led the design of the modular ability system and player abilities with exceptional clarity and creativity.</p>
-        <cite>Mikhail Stupnikov · People Can Fly</cite>
+        <cite><a href="https://www.linkedin.com/in/jacoblavenderdesign/details/recommendations/" target="_blank" rel="noopener">Mikhail Stupnikov · People Can Fly · LinkedIn</a></cite>
       </blockquote>
       <blockquote class="reveal">
         <p>Jacob is a pleasure to work with and a talented designer. He requires minimal direction to achieve great results.</p>
-        <cite>Steve Dyck · Jar of Sparks</cite>
+        <cite><a href="https://www.linkedin.com/in/jacoblavenderdesign/details/recommendations/" target="_blank" rel="noopener">Steve Dyck · Jar of Sparks · LinkedIn</a></cite>
       </blockquote>
     </div>
   </div>
@@ -405,8 +384,6 @@
   const WX = name => `img/${name}.jpg`;
   const steam = (app, hash) => `${SS}${app}/ss_${hash}.600x338.jpg`;
 
-  // Hero wall of game art: top row (mostly off-screen) is other work, middle is Gearbox, bottom is Fortnite seasons.
-  // Short rows repeat to 9+ images, then each row is doubled so the drift loops seamlessly on wide screens.
   const rows = [
     [WX('penn-teller-vr'), steam(397540, '9868ee40f39749a4c8222502cf86525ee32c1bef'), WX('jar-of-sparks'), WX('mouse-playhouse-vr'),
      steam(1286680, '9eec41e5b6d47e4a63fb7f0a0eed4819baeee4f5'), WX('people-can-fly'), steam(991260, '68e8ee4f8014fff816cff49d7f48ba418d14ae1f')],
@@ -417,18 +394,15 @@
   document.querySelector('.mosaic').innerHTML = rows.map(fill).map(r =>
     `<div class="row">${[...r, ...r].map(u => `<img src="${u}" alt="">`).join('')}</div>`).join('');
 
-  // Reels load only when clicked: shows a thumbnail, keeps the page fast
   document.querySelectorAll('.player').forEach(el => {
     const id = el.dataset.yt;
-    el.style.backgroundImage = `url(${id ? `https://i.ytimg.com/vi/${id}/maxresdefault.jpg` : el.dataset.poster})`;
-    if (!id) { el.classList.add('soon'); el.disabled = true; return; }
+    el.style.backgroundImage = `url(https://i.ytimg.com/vi/${id}/maxresdefault.jpg)`;
     el.innerHTML = '<span class="play"><svg width="30" height="30" viewBox="0 0 24 24" fill="#0a0b0f"><path d="M8 5v14l11-7z"/></svg></span>';
     el.addEventListener('click', () => {
       el.innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${id}?autoplay=1&rel=0" title="${el.getAttribute('aria-label')}" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>`;
     }, { once: true });
   });
 
-  // Toolkit: tapping a chip shows its story under that column; the first chip of each column starts open
   document.querySelectorAll('[data-group]').forEach(group => {
     const chips = group.querySelectorAll('.chip'), note = group.querySelector('.note');
     const pick = chip => {
@@ -439,7 +413,6 @@
     pick(chips[0]);
   });
 
-  // Fade sections up as they scroll in
   const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { threshold: .12 });
   document.querySelectorAll('.reveal').forEach(el => io.observe(el));
 </script>
