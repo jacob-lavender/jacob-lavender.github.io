@@ -158,6 +158,11 @@
     .reels { padding-top: 70px; }
     .row img { width: 220px; }
   }
+  /* Taller than wide: the 3-row collage only covers the top, so size the hero to its text
+     (plus room for the collage) instead of 78% of the screen height. */
+  @media (orientation: portrait) {
+    .hero { min-height: 0; padding-top: max(120px, 30vw); }
+  }
   @media (max-width: 420px) {
     .pill span { display: none; }
     .pill { padding: 0 11px; }
@@ -242,7 +247,7 @@
           <div class="label">ProbablyMonsters · UE5</div>
           <h3 class="display">Dawnfire</h3>
           <div class="role">Lead &amp; Principal Combat Designer</div>
-          <p>Co-op action RPG, revealed at The Game Awards 2026 and coming in 2027. Led the combat team and helped raise the external playtest score from 61 to 93. Built 32 player abilities and 20+ enemies.</p>
+          <p>Co-op action RPG, revealed at The Game Awards 2026. Hired and led a combat team of 5 designers and 4 programmers. Built 32 player abilities and 20+ enemies.</p>
         </div>
       </article>
 
